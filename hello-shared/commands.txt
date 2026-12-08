@@ -1,0 +1,12 @@
+# Run these commands from the hello-shared project directory.
+
+export CROSS_COMPILE=aarch64-linux-
+export PATH="$HOME/embedded/iomico_class/lecture_1/aarch64--glibc--stable-2026.08-1/bin:$PATH"
+"${CROSS_COMPILE}gcc" --version
+make clean
+make
+file hello libmessage.so
+aarch64-linux-readelf -d hello | grep -E 'NEEDED|RUNPATH|RPATH'
+aarch64-linux-readelf -s hello | grep print_message
+aarch64-linux-readelf -s libmessage.so | grep -E 'print_message|puts|printf'
+aarch64-linux-readelf -d libmessage.so | grep NEEDED
