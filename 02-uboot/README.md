@@ -286,15 +286,3 @@ gpio status -a
 - `gpio status -a` displays GPIO direction/value or peripheral function. GPIO14 and GPIO15 showed `func`, consistent with UART use.
 
 Avoid `saveenv`, memory-write commands, flash erase/write commands, and GPIO output commands while exploring: they can change settings, storage, memory, or hardware state.
-
-## Submission checklist
-
-The course README says to work on a separate branch on my fork, put deliverables in `02-uboot/`, tag the commit with `hw02-uboot`, and push both branch and tag. The grading process evaluates the commit referenced by that tag.
-
-Before submission:
-
-- [x] Verify the SD card contains the corrected `dtoverlay=disable-bt` setting and `overlays/disable-bt.dtbo`.
-- [ ] Ensure the screenshot does not expose the board serial number or Ethernet MAC address.
-- [ ] Check `git status`, confirm the intended branch and fork remote, then commit the work.
-- [ ] Create the required `hw02-uboot` tag at the commit containing the completed deliverables.
-- [ ] Push the branch and tag to my fork.
